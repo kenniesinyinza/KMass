@@ -32,6 +32,8 @@ document.getElementById('contactForm').addEventListener('submit', function (even
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
     const message = document.getElementById('message').value.trim();
+    const form = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
 
     const subject = encodeURIComponent('New contact message from ' + name);
     const body = encodeURIComponent(
@@ -40,5 +42,7 @@ document.getElementById('contactForm').addEventListener('submit', function (even
         'Message:\n' + message
     );
 
-    window.location.href = 'mailto:your@email.com?subject=' + subject + '&body=' + body;
+    form.reset();
+    formStatus.textContent = 'Opening your email app. Send the prepared message to deliver it only to the admin.';
+    window.location.href = 'mailto:Kenniesinyinza@gmail.com?subject=' + subject + '&body=' + body;
 });
