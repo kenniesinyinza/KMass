@@ -4,129 +4,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KennyMass</title>
+    <meta name="description" content="Kenny Mass - aspiring software developer portfolio">
+    <title>Kenny Mass | Software Developer</title>
     <link rel="stylesheet" href="style-css/index.css">
 </head>
 <body>
 
     <header>
-        <h2 class="logo">Kenny<span>Mass</span></h2>
-        <nav>
-            <a href="#home">Home</a>
+        <a class="logo" href="#home" aria-label="Go to homepage">KM<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav">
+            <a class="active" href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <section class="hero" id="home">
-
-        <div class="profile-content">
-            <p class="welcome">WELCOME TO MY WORLD</p>
-
-            <h1>Hello, I'm <span>Kenny Mass</span></h1>
-
-            <h2>Aspiring Software Developer</h2>
-
-            <p class="description">
-                I am a passionate technology enthusiast who loves
-                learning new things, solving problems and building
-                creative digital solutions.
-            </p>
-
-            <div class="buttons">
-                <a href="#about" class="btn">Explore More</a>
-                <a href="#contact" class="btn outline">Contact Me</a>
-            </div>
-        </div>
-
-        <div class="profile-image">
-            <img src="image/WhatsApp Image 2026-10-04 at 6.24.13 PM.jpeg" alt="My Profile Picture">
-        </div>
-
-    </section>
-
-    <section class="about" id="about">
-        <h2>About <span>Me</span></h2>
-        <p>
-            I am a software engineering student interested in
-            programming, web development and technology.
-            My goal is to develop skills that will help me
-            create useful solutions to real-world problems.
-        </p>
-    </section>
-
-    <section class="skills" id="skills">
-        <h2>My <span>Skills</span></h2>
-
-        <div class="skill-container">
-            <button class="skill-card" type="button" aria-expanded="false">
-                <span class="skill-number">01</span>
-                <span class="skill-name">HTML</span>
-                <span class="skill-level"><span style="--level: 85%"></span></span>
-                <span class="skill-detail">Semantic, accessible and well-structured web pages.</span>
-            </button>
-
-            <button class="skill-card" type="button" aria-expanded="false">
-                <span class="skill-number">02</span>
-                <span class="skill-name">CSS</span>
-                <span class="skill-level"><span style="--level: 80%"></span></span>
-                <span class="skill-detail">Responsive layouts, animations and modern page design.</span>
-            </button>
-
-            <button class="skill-card" type="button" aria-expanded="false">
-                <span class="skill-number">03</span>
-                <span class="skill-name">Video editing</span>
-                <span class="skill-level"><span style="--level: 75%"></span></span>
-                <span class="skill-detail">Creative cuts, pacing, effects and engaging visual stories.</span>
-            </button>
-
-            <button class="skill-card" type="button" aria-expanded="false">
-                <span class="skill-number">04</span>
-                <span class="skill-name">Problem solving</span>
-                <span class="skill-level"><span style="--level: 90%"></span></span>
-                <span class="skill-detail">Breaking down challenges and finding practical solutions.</span>
-            </button>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <h2>Let's <span>Connect</span></h2>
-        <p>Have a project or opportunity? Feel free to reach out.</p>
-
-        <form class="contact-form" id="contactForm">
-            <div class="form-group">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" placeholder="Your name" required>
+    <main>
+        <section class="hero" id="home">
+            <div class="profile-content">
+                <p class="welcome">SOFTWARE ENGINEERING STUDENT</p>
+                <h1>Building ideas into <span>digital experiences.</span></h1>
+                <p class="description">
+                    I'm Kenny Mass, an aspiring software developer focused on
+                    practical problem-solving, clean interfaces and continuous learning.
+                </p>
+                <div class="buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn outline">Contact Me</a>
+                </div>
             </div>
 
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="Your email" required>
+            <div class="profile-visual">
+                <div class="profile-ring"></div>
+                <div class="profile-image">
+                    <img src="image/WhatsApp Image 2026-10-04 at 6.24.13 PM.jpeg" alt="Kenny Mass">
+                </div>
+                <div class="availability"><span></span> Available for opportunities</div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="section-heading">
+                <p>ABOUT ME</p>
+                <h2>Curious by nature.<br><span>Developer by choice.</span></h2>
+            </div>
+            <div class="about-content">
+                <p>
+                    I am a technology enthusiast who enjoys turning challenges into
+                    useful, accessible and visually engaging solutions. I am currently
+                    developing my skills across web development, programming and digital media.
+                </p>
+                <div class="about-stats">
+                    <div><strong>4+</strong><span>Core skills</span></div>
+                    <div><strong>100%</strong><span>Learning mindset</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="section-heading centered">
+                <p>MY EXPERTISE</p>
+                <h2>Skills <span>&amp; Tools</span></h2>
             </div>
 
-            <div class="form-group">
-                <label for="message">Comment</label>
-                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            <div class="skill-container">
+                <button class="skill-card" type="button" aria-expanded="false">
+                    <span class="skill-number">01</span>
+                    <span class="skill-name">HTML</span>
+                    <span class="skill-level"><span style="--level: 85%"></span></span>
+                    <span class="skill-detail">Semantic, accessible and well-structured web pages.</span>
+                </button>
+                <button class="skill-card" type="button" aria-expanded="false">
+                    <span class="skill-number">02</span>
+                    <span class="skill-name">CSS</span>
+                    <span class="skill-level"><span style="--level: 80%"></span></span>
+                    <span class="skill-detail">Responsive layouts, animations and modern page design.</span>
+                </button>
+                <button class="skill-card" type="button" aria-expanded="false">
+                    <span class="skill-number">03</span>
+                    <span class="skill-name">Video Editing</span>
+                    <span class="skill-level"><span style="--level: 75%"></span></span>
+                    <span class="skill-detail">Creative cuts, pacing, effects and engaging visual stories.</span>
+                </button>
+                <button class="skill-card" type="button" aria-expanded="false">
+                    <span class="skill-number">04</span>
+                    <span class="skill-name">Problem Solving</span>
+                    <span class="skill-level"><span style="--level: 90%"></span></span>
+                    <span class="skill-detail">Breaking down challenges and finding practical solutions.</span>
+                </button>
             </div>
+        </section>
 
-            <button type="submit" class="btn">Send Message</button>
-            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
-    </section>
+        <section class="projects" id="projects">
+            <div class="section-heading">
+                <p>SELECTED WORK</p>
+                <h2>Projects <span>&amp; Practice</span></h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card featured">
+                    <div class="project-mark">01</div>
+                    <p class="project-type">Web Development</p>
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive portfolio built to present my profile, skills and professional links.</p>
+                    <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-mark">02</div>
+                    <p class="project-type">UI Practice</p>
+                    <h3>Interactive Components</h3>
+                    <p>Reusable interface patterns with accessible states and responsive layouts.</p>
+                    <div class="project-tags"><span>UI</span><span>Accessibility</span></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-mark">03</div>
+                    <p class="project-type">Creative Media</p>
+                    <h3>Video Editing</h3>
+                    <p>Short-form visual stories focused on pacing, rhythm and clear communication.</p>
+                    <div class="project-tags"><span>Editing</span><span>Storytelling</span></div>
+                </article>
+            </div>
+        </section>
 
-    <script src="javascript/index.js"></script>
+        <section class="contact" id="contact">
+            <div class="section-heading centered">
+                <p>GET IN TOUCH</p>
+                <h2>Let's <span>Connect</span></h2>
+            </div>
+            <p class="contact-intro">Have a project or opportunity? I would be happy to hear from you.</p>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
 
     <footer>
         <p>© 2026 Kenny Mass. All Rights Reserved.</p>
-
         <div class="social-links">
-            <a href="https://www.facebook.com/KennyMasstwo?mibextid=ZbWKwL" target="_blank" aria-label="Facebook">Facebook</a>
-            <a href="https://youtube.com/@kennymass_kms?si=hwb32vgztJAgPHDx" target="_blank" aria-label="YouTube">YouTube</a>
-            <a href="https://www.instagram.com/kennymass2?lqvp=MXV5dWgxamk3NzFjYg==" target="_blank" aria-label="Instagram">Instagram</a>
-            <a href="https://x.com/Kenny_Mass2" target="_blank" aria-label="X">X</a>
+            <a href="https://www.facebook.com/KennyMasstwo?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://youtube.com/@kennymass_kms?si=hwb32vgztJAgPHDx" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.instagram.com/kennymass2?lqvp=MXV5dWgxamk3NzFjYg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://x.com/Kenny_Mass2" target="_blank" rel="noopener noreferrer">X</a>
         </div>
     </footer>
 
+    <script src="javascript/index.js"></script>
 </body>
 </html>

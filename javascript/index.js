@@ -1,5 +1,8 @@
 const skillsSection = document.querySelector('.skills');
 const skillCards = document.querySelectorAll('.skill-card');
+const menuToggle = document.querySelector('.menu-toggle');
+const mainNav = document.querySelector('.main-nav');
+const navLinks = document.querySelectorAll('.main-nav a');
 
 const skillObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
@@ -26,6 +29,31 @@ skillCards.forEach((card) => {
     });
 });
 
+menuToggle.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+    });
+});
+
+const sections = document.querySelectorAll('main section[id]');
+const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+            });
+        }
+    });
+}, { rootMargin: '-40% 0px -55% 0px' });
+
+sections.forEach((section) => sectionObserver.observe(section));
+
 document.getElementById('contactForm').addEventListener('submit', function (event) {
     event.preventDefault();
 
@@ -35,7 +63,7 @@ document.getElementById('contactForm').addEventListener('submit', function (even
     const form = document.getElementById('contactForm');
     const formStatus = document.getElementById('formStatus');
 
-    const subject = encodeURIComponent('New contact message from ' + name);
+    const subject = encodeURIComponent('New portfolio message from ' + name);
     const body = encodeURIComponent(
         'Name: ' + name + '\n' +
         'Email: ' + email + '\n\n' +
@@ -43,6 +71,6 @@ document.getElementById('contactForm').addEventListener('submit', function (even
     );
 
     form.reset();
-    formStatus.textContent = 'Opening your email app. Send the prepared message to deliver it only to the admin.';
+    formStatus.textContent = 'Opening your email app with the prepared message.';
     window.location.href = 'mailto:Kenniesinyinza@gmail.com?subject=' + subject + '&body=' + body;
 });
